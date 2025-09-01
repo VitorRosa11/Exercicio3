@@ -5,10 +5,9 @@ package com.mycompany.exercicio3;
 public class Exercicio3 {
 
     public static void main(String[] args) {
-       String ola = "OlÃ¡";
-       String mundo = ", Mundo!";
-       String concatenacao = ola + mundo;
-       
-        System.out.println(concatenacao);
+      Concatenacao concatenacao = new Concatenacao();
+
+        // Chamando o método
+        concatenacao.concatenarStrings();
     }
 }
